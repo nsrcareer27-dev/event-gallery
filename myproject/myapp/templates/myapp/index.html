@@ -1,0 +1,361 @@
+{% load static  %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>trail</title>
+    <meta name="description" content="Top Event Planner in Chennai | Weddings, Corporate, Parties | 500+ Happy Clients">
+    <meta name="keywords" content="Event planner Chennai, wedding organizer, corporate event management, birthday decoration">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<!-- ✅ Link to Django static CSS -->
+  <link rel="stylesheet" href="{% static 'myapp/style.css' %}">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <nav class="navbar">
+                <div class="logo">EventX</div>
+                <ul class="nav-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <div class="nav-icons">
+                    <div class="search-box">
+                        <input type="text" placeholder="Search events...">
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="chips">
+            <span class="chip">Wedding Planner</span>
+            <span class="chip">Corporate Events</span>
+            <span class="chip">Birthday Parties</span>
+            <span class="chip">Stage Design</span>
+            <span class="chip">Catering</span>
+        </div>
+
+        <div class="hero-content">
+            <div class="hero-text">
+                <div class="eyebrow">Event Management • India</div>
+                <h1>Find the perfect service for your next event</h1>
+                <p>Search top services, packages, vendors and creative ideas — fast. Try typing or pick one of the suggested keywords.</p>
+            </div>
+
+            <div class="search-card">
+                <div class="search-input">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+                        <path d="M21 21L15 15M17 10C17 13.866 13.866 17 10 17C6.13401 17 3 13.866 3 10C3 6.13401 6.13401 3 10 3C13.866 3 17 6.13401 17 10Z" stroke="currentColor" stroke-width="2"/>
+                    </svg>
+                    <input type="text" placeholder="Try: Wedding Planner, DJ, Catering...">
+                </div>
+                <button class="btn">Search</button>
+                <div class="quick-tags">
+                    <span class="tag">Photography</span>
+                    <span class="tag">DJ & Lighting</span>
+                    <span class="tag">Venue Booking</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Us</h2>
+            <p class="section-subtitle">
+                At Eventify, we believe every event deserves to be memorable. From corporate conferences to personal celebrations,
+                we bring creativity, precision, and passion to every project we handle.
+            </p>
+
+            <div class="story">
+                <p>Founded in 2022 by a team of passionate event planners, Eventify started with a simple mission: to transform ordinary gatherings into extraordinary experiences. Over the past few years, we have successfully organized more than 500 events.</p>
+            </div>
+
+            <div class="achievements">
+                <div class="achievement">
+                    <h3>500+</h3>
+                    <p>Events Successfully Managed</p>
+                </div>
+                <div class="achievement">
+                    <h3>300+</h3>
+                    <p>Satisfied Clients</p>
+                </div>
+                <div class="achievement">
+                    <h3>5</h3>
+                    <p>Years of Expertise</p>
+                </div>
+                <div class="achievement">
+                    <h3>50+</h3>
+                    <p>Professional Staff</p>
+                </div>
+            </div>
+
+            <div class="team">
+                <h3 class="section-title">Meet Our Team</h3>
+                <div class="team-members">
+                    <div class="member">
+                        <img src="https://images.unsplash.com/photo-1603415526960-f8f0a1f4a3c7?auto=format&fit=crop&w=600&q=80" alt="John Doe">
+                        <h4>John Doe</h4>
+                        <p class="role">Founder & CEO</p>
+                        <p>Over 10 years of experience in event planning</p>
+                    </div>
+                    <div class="member">
+                        <img src="https://images.unsplash.com/photo-1607746882042-944635dfe10e?auto=format&fit=crop&w=600&q=80" alt="Jane Smith">
+                        <h4>Jane Smith</h4>
+                        <p class="role">Head of Operations</p>
+                        <p>Coordinates with clients and vendors</p>
+                    </div>
+                    <div class="member">
+                        <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?auto=format&fit=crop&w=600&q=80" alt="Mike Lee">
+                        <h4>Mike Lee</h4>
+                        <p class="role">Event Manager</p>
+                        <p>Specializes in creative event design</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="div">
+                <a href="#services" class="cta-btn">Discover Our Services</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+  <section id="gallery" class="gallery">
+    <div class="container">
+        <h2 class="section-title">Event Gallery</h2>
+        <p class="section-subtitle">A glimpse into our most memorable and diverse events.</p>
+
+        <div class="gallery-main">
+            <img id="main-image" src="https://images.unsplash.com/photo-1729893633637-012700acdc60?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8OHx8dG9wJTIwYnVzaW5lc3MlMjBmYWlyfGVufDB8fDB8fHww&auto=format&fit=crop&q=60&w=1000" alt="Main Event">
+        </div>
+
+        <div class="gallery-thumbs">
+            <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=600&q=80" alt="Birthday" onclick="changeImage(this)">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=600&q=80" alt="Wedding" onclick="changeImage(this)">
+            <img src="https://images.unsplash.com/photo-1464983953574-0892a716854b?auto=format&fit=crop&w=600&q=80" alt="Sports" onclick="changeImage(this)">
+            <img src="https://images.unsplash.com/photo-1503676382389-4809596d5290?auto=format&fit=crop&w=600&q=80" alt="Conference" onclick="changeImage(this)">
+            <img src="https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=600&q=80" alt="Music Festival" onclick="changeImage(this)">
+            <img src="https://images.unsplash.com/photo-1515378791036-0648a3ef77b2?auto=format&fit=crop&w=600&q=80" alt="Festival" onclick="changeImage(this)">
+            <img src="https://images.unsplash.com/photo-1524985069026-dd778a71c7b4?auto=format&fit=crop&w=600&q=80" alt="Kids Party" onclick="changeImage(this)">
+            <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=600&q=80" alt="New Year Celebration" onclick="changeImage(this)">
+            <img src="https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=600&q=80" alt="Christmas Party" onclick="changeImage(this)">
+            <img src="https://images.unsplash.com/photo-1482062364825-616fd23b8fc1?auto=format&fit=crop&w=600&q=80" alt="Diwali Celebration" onclick="changeImage(this)">
+        </div>
+    </div>
+</section>
+
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <div class="scroll-container">
+                <div class="service-card">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD8DKlSFzWNyokQXAadN1VPHz42g-ypOelqQ&s" alt="Birthday Party">
+                    <div class="service-overlay">
+                        <h3>Birthday Party</h3>
+                        <p>Fun-filled birthday celebrations for all ages.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="data:image/jpeg;base64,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" alt="Wedding">
+                    <div class="service-overlay">
+                        <h3>Wedding Ceremony</h3>
+                        <p>Beautifully organized weddings with full planning.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1531058020387-3be344556be6?auto=format&fit=crop&w=600&q=80" alt="Corporate Event">
+                    <div class="service-overlay">
+                        <h3>Corporate Events</h3>
+                        <p>Professional conferences and workshops.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=600&q=80" alt="Product Launch">
+                    <div class="service-overlay">
+                        <h3>Product Launch</h3>
+                        <p>Impressive launches with full media coverage.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://images.unsplash.com/photo-1591604466107-ec97de577aff?auto=format&fit=crop&w=600&q=80" alt="Engagement">
+                    <div class="service-overlay">
+                        <h3>Engagement Ceremony</h3>
+                        <p>Elegant engagement parties with full decor.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <img src="https://wannaparty.in/cdn/shop/files/5002020_Wanna-Party-Happy-Anniversary-Decoration-Items_1d13b6da-a375-402d-b6eb-9f21801c7455.jpg?v=1747727936&width=1445" alt="Anniversary">
+                    <div class="service-overlay">
+                        <h3>Anniversary Celebration</h3>
+                        <p>Memorable anniversaries with themes.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section id="reviews" class="reviews">
+        <div class="container">
+            <h2 class="section-title">Client Reviews</h2>
+            
+            <div class="scroll-container">
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"The birthday party was amazing! Loved the decorations and how everything was well planned."</p>
+                    <div class="reviewer">
+                        <img src=""alt="Priya">
+                        <div>
+                            <strong>Priya Sharma</strong>
+                            <p>Verified Client</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Our wedding looked magical! The team made sure every moment was perfect. Highly recommended."</p>
+                    <div class="reviewer">
+                        <img src="https://images.unsplash.com/photo-1529665253569-6d01c0eaf7b6?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NHx8cHJvZmlsZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=1000" alt="Rahul">
+                        <div>
+                            <strong>Rahul Mehta</strong>
+                            <p>Verified Client</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p class="review-text">"Professional service for our corporate event. Everything was on time and perfectly executed."</p>
+                    <div class="reviewer">
+                        <img src=" https://plus.unsplash.com/premium_photo-1690407617542-2f210cf20d7e?ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NXx8cHJvZmlsZXxlbnwwfHwwfHx8MA%3D%3D&auto=format&fit=crop&q=60&w=1000" alt="Anita">
+                        <div>
+                            <strong>Anita Desai</strong>
+                            <p>Verified Client</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="review-card">
+                    <div class="stars">★★★★☆</div>
+                    <p class="review-text">"Great experience with the engagement ceremony planning. Very creative team!"</p>
+                    <div class="reviewer">
+                        <img src="https://images.unsplash.com/photo-1599566150163-29194dcaad36?auto=format&fit=crop&w=80&q=80" alt="Vikram">
+                        <div>
+                            <strong>Vikram Singh</strong>
+                            <p>Verified Client</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section id="faq" class="faq">
+        <div class="container">
+            <h2 class="section-title">Frequently Asked Questions</h2>
+            <p class="section-subtitle">Quick answers to common questions about our event services.</p>
+
+            <div class="faq-container">
+                <div class="faq-item">
+                    <button class="faq-question">1. What types of events do you organize?</button>
+                    <div class="faq-answer">
+                        <p>We organize a wide range of events including weddings, corporate conferences, birthday parties, product launches, music concerts, and more — fully customized to your needs.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">2. Do you provide full event planning or just coordination?</button>
+                    <div class="faq-answer">
+                        <p>We offer both! From full event planning and design to day-of coordination, you can choose the level of service that fits your requirements and budget.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">3. Can you handle decorations and catering as well?</button>
+                    <div class="faq-answer">
+                        <p>Yes, we collaborate with professional decorators and caterers to ensure every detail — from theme setup to dining experience — aligns with your event’s style and vision.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">4. How far in advance should we book our event?</button>
+                    <div class="faq-answer">
+                        <p>We recommend booking at least 2–3 months in advance, especially for large-scale events or wedding seasons, to secure your preferred date and venue.</p>
+                    </div>
+                </div>
+
+                <div class="faq-item">
+                    <button class="faq-question">5. Do you offer custom themes or packages?</button>
+                    <div class="faq-answer">
+                        <p>Absolutely! We design personalized themes and flexible packages to match your preferences — whether you want an elegant gold setup, a minimal modern event, or a vibrant festival theme.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <p class="section-subtitle">Let's make your event unforgettable</p>
+
+            <form onsubmit="event.preventDefault(); alert('Message sent!');">
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Your Message" required></textarea>
+                <button type="submit" class="btn">Send Message</button>
+            </form>
+
+            <div class="contact-info">
+                <p>WhatsApp: <a href="https://wa.me/918838594514" target="_blank">Chat Now</a></p>
+                <p>Email: <a href="mailto:hello@eventify.com">hello@eventify.com</a></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 Eventify | Making Events Memorable.</p>
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Float Button -->
+    <a href="https://wa.me/918838594514" class="whatsapp-float" target="_blank" aria-label="Chat on WhatsApp">
+        <svg viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+    </a>
+
+<!-- ✅ Django static JS -->
+<script src="{% static 'myapp/script.js' %}"></script>
+</body>
+</html>
